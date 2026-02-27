@@ -1,0 +1,38 @@
+{
+  "name": "@hoishing-lam/fund",
+  "version": "1.0.0",
+  "description": "tool for fund query, add and remove",
+  "main": "lib/index.js",
+  "bin": {
+    "fund": "bin/index.cjs"
+  },
+  "engines": {
+    "node": ">=22",
+    "pnpm": ">=9"
+  },
+  "keywords": [
+    "fund"
+  ],
+  "author": "hoishing-lam",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hoishing-lam/fund.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "ISC",
+  "scripts": {
+    "build": "tsc",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "enquirer": "^2.4.1"
+  }
+}
