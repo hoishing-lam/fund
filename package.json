@@ -27,12 +27,14 @@
     "prepare": "husky"
   },
   "devDependencies": {
+    "@types/node": "^25.3.2",
     "husky": "^9.1.7",
     "lint-staged": "^16.2.7",
     "prettier": "^3.8.1",
     "typescript": "^5.9.3"
   },
   "dependencies": {
+    "console-table-printer": "^2.15.0",
     "enquirer": "^2.4.1"
   }
 }
